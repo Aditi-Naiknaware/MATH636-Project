@@ -128,7 +128,7 @@ plt.legend()
 plt.grid(alpha=0.3)
 
 plt.tight_layout()
-plt.savefig("plots/figure2a/slow_repair_states.png", dpi=300, bbox_inches="tight")
+plt.savefig("plots/slow_repair/figure2a/slow_repair_states.png", dpi=300, bbox_inches="tight")
 plt.close()
 
 print("Saved slow_repair_states.png")

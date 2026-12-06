@@ -155,7 +155,7 @@ def sensitivity_plot(parameter_name):
     plt.tight_layout()
 
     file_name = (
-        f"plots/sensitivity/sensitivity_{parameter_name}.png"
+        f"plots/slow_repair/sensitivity/sensitivity_{parameter_name}.png"
     )
 
     plt.savefig(

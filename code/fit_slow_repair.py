@@ -380,7 +380,7 @@ plt.grid(alpha=0.3)
 plt.tight_layout()
 
 plt.savefig(
-    "plots/figure2a/figure2a_slow_repair_fit.png",
+    "plots/slow_repair/figure2a/figure2a_slow_repair_fit.png",
     dpi=300,
     bbox_inches="tight"
 )
@@ -414,7 +414,7 @@ plt.grid(alpha=0.3)
 plt.tight_layout()
 
 plt.savefig(
-    "plots/figure2a/figure2a_fitted_states.png",
+    "plots/slow_repair/figure2a/figure2a_fitted_states.png",
     dpi=300,
     bbox_inches="tight"
 )
@@ -456,7 +456,7 @@ plt.grid(alpha=0.3)
 plt.tight_layout()
 
 plt.savefig(
-    "plots/figure2a/figure2a_residuals.png",
+    "plots/slow_repair/figure2a/figure2a_residuals.png",
     dpi=300,
     bbox_inches="tight"
 )

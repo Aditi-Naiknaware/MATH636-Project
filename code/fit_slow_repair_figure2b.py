@@ -458,7 +458,7 @@ def fit_guide(guide_name):
     )
 
     plt.savefig(
-        f"plots/figure2b/figure2b_{safe_name}_fit.png",
+        f"plots/slow_repair/figure2b/figure2b_{safe_name}_fit.png",
         dpi=300,
         bbox_inches="tight"
     )
@@ -504,7 +504,7 @@ def fit_guide(guide_name):
     plt.tight_layout()
 
     plt.savefig(
-        f"plots/figure2b/figure2b_{safe_name}_residuals.png",
+        f"plots/slow_repair/figure2b/figure2b_{safe_name}_residuals.png",
         dpi=300,
         bbox_inches="tight"
     )
@@ -577,7 +577,7 @@ print(
 
 # Save results for later use
 results_df.to_csv(
-    "plots/figure2b/figure2b_slow_repair_results.csv",
+    "results/figure2b_slow_repair_results.csv",
     index=False
 )
 
